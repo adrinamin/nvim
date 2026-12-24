@@ -42,10 +42,15 @@ vim.o.complete = ".,o"
 vim.o.completeopt = "fuzzy,menuone,noselect"
 -- Enable the new autocomplete system
 vim.o.autocomplete = true
--- Set popup height
-vim.o.pumheight = 7
+-- popup config
+vim.o.pumheight = 7 -- height
+vim.o.pumblend = 12 -- transparency
+vim.o.pumborder = "rounded" -- border style
 
 set.shortmess:append("c")
+
+-- set statusline
+vim.o.statusline = "%#StatusLine#%{%v:lua.require'statusline'.render()%}"
 
 -- tabs
 vim.o.showtabline = 2
